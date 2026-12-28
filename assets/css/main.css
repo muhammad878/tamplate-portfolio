@@ -1,0 +1,70 @@
+/* ============================================================
+   main.css — Global Styles, Variables, Typography, Reset
+   ============================================================ */
+
+/* ── FONT VARIABLES ─────────────────────────────────────────── */
+.geist_da832ead-module__aN_Ytq__variable { --font-sans: 'Inter', system-ui, -apple-system, sans-serif; }
+.geist_da832ead-module__aN_Ytq__className { font-family: 'Inter', system-ui, sans-serif; }
+.space_grotesk_1c98dde0-module__UWF_3q__className { font-family: 'Space Grotesk', sans-serif; }
+
+:root {
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-geist-mono: 'JetBrains Mono', monospace;
+}
+
+/* ── UTILITIES ──────────────────────────────────────────────── */
+.font-mono { font-family: 'JetBrains Mono', monospace !important; }
+.font-sans { font-family: 'Inter', system-ui, sans-serif !important; }
+
+/* ── GLOBAL IMAGE & CONTAINER SAFEGUARDS ────────────────────── */
+img { display: block; max-width: 100%; height: auto; }
+img.h-full { height: 100%; width: 100%; object-fit: cover; }
+img[style*="position:absolute"] { max-width: none; }
+
+/* Ensure Profile Card always has explicit visible height & image */
+.pc-card-wrapper {
+    width: 100%;
+    height: 360px !important;
+    min-height: 360px !important;
+}
+.pc-card-shell,
+.pc-card,
+.pc-content {
+    width: 100%;
+    height: 100%;
+}
+.pc-card img {
+    display: block !important;
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: top center !important;
+}
+
+/* Ensure Project 16:9 preview cards always render visibly on desktop & mobile */
+#projects [data-tilt] {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 190px;
+    overflow: hidden;
+}
+#projects [data-tilt] img {
+    display: block !important;
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* Ensure Journey folder papers render cleanly */
+.folder .paper-content img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}

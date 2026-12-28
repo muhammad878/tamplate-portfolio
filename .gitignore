@@ -1,0 +1,20 @@
+# Local scratch & legacy files (excluded from public repo)
+inspact.html
+kalkulator.html
+inventory_data.txt
+brivganti.md
+catatan-folder-popup.md
+build.ps1
+foto newww (1).png
+submission/
+assets/images/kalkulator.jpg
+assets/js/app.js
+assets/js/components/
+assets/js/pages/
+assets/js/utils/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.cursor/

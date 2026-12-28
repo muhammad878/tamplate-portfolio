@@ -1,0 +1,249 @@
+/* ============================================================
+   components.css — UI Components & Mobile 60fps Optimizations
+   ============================================================ */
+
+/* ── SMOOTH MOBILE SCROLL & OVERFLOW GUARD ──────────────────── */
+html, body {
+    overflow-x: clip;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* ── CODE TYPING ANIMATION ──────────────────────────────────── */
+.code-cursor {
+    display: inline-block;
+    animation: blink 1s step-end infinite;
+    font-weight: 700;
+    color: #000;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: 0; }
+}
+
+.clr-keyword { color: #404040; font-weight: 700; }
+.clr-string  { color: #000; }
+.clr-class   { color: #525252; }
+.clr-comment { color: #a3a3a3; font-style: italic; }
+.clr-default { color: #737373; }
+
+/* ── MOBILE MENU (GPU-only transform + opacity) ─────────────── */
+#mobile-menu {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.98);
+    z-index: 999;
+    transform: translate3d(0, -100%, 0);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    overscroll-behavior: contain;
+}
+
+#mobile-menu.menu-open {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#mobile-menu a {
+    font-size: 1.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #000;
+    text-decoration: none;
+    padding: 0.25rem 0.75rem;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#mobile-menu a:hover,
+#mobile-menu a:active {
+    color: #737373;
+}
+
+/* ── SCROLL REVEAL (no permanent will-change VRAM bloat) ────── */
+[data-reveal] {
+    backface-visibility: hidden;
+}
+
+/* ── FLOATING HERO BADGES (GPU translate3d) ─────────────────── */
+.hero-badges {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.hero-badge {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    border: 2px solid #000;
+    border-radius: 999px;
+    background: #fff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+    box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.12);
+    pointer-events: auto;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    animation: floatBadge 6s ease-in-out infinite;
+    backface-visibility: hidden;
+}
+
+.hero-badge:active { cursor: grabbing; }
+.hero-badge.dark { background: #000; color: #fff; border-color: #000; }
+.hero-badge.circle { width: 52px; height: 52px; padding: 0; justify-content: center; font-size: 22px; }
+.hero-badge.lg { font-size: 15px; padding: 10px 22px; }
+
+/* Pause hero animations automatically when scrolled offscreen */
+#home.hero-offscreen .hero-badge,
+#home.hero-offscreen .code-cursor,
+#home.hero-offscreen .animate-ping,
+#home.hero-offscreen .animate-pulse {
+    animation-play-state: paused !important;
+}
+
+@keyframes floatBadge {
+    0%, 100% { transform: var(--badge-rotate, rotate(0deg)) translate3d(0, 0, 0); }
+    50%      { transform: var(--badge-rotate, rotate(0deg)) translate3d(0, -10px, 0); }
+}
+
+.badge-1 { top: 22%; left: 4%;   --badge-rotate: rotate(-10deg); animation-delay: 0s; }
+.badge-2 { top: 34%; left: 17%;  --badge-rotate: rotate(8deg);   animation-delay: 0.8s; }
+.badge-3 { top: 14%; left: 30%;  --badge-rotate: rotate(-5deg);  animation-delay: 0.3s; }
+.badge-4 { top: 28%; left: 48%;  --badge-rotate: rotate(6deg);   animation-delay: 1.2s; }
+.badge-5 { top: 16%; right: 20%; --badge-rotate: rotate(-8deg);  animation-delay: 0.6s; }
+.badge-6 { top: 30%; right: 9%;  --badge-rotate: rotate(10deg);  animation-delay: 1.5s; }
+.badge-7 { top: 18%; right: 3%;  --badge-rotate: rotate(0deg);   animation-delay: 0.4s; }
+
+/* ── MOBILE LAYOUT & PERFORMANCE TUNING (<= 768px) ──────────── */
+@media (max-width: 768px) {
+    /* Eliminate expensive backdrop-blur repaints during mobile scroll */
+    nav.main-nav {
+        background-color: rgba(255, 255, 255, 0.98) !important;
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+    }
+
+    #contact .backdrop-blur-sm {
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+        background-color: #141414 !important;
+    }
+
+    /* Clean Hero layout on phone screens (zero overlap with title or bottom bar) */
+    #home {
+        min-height: 100svh;
+        height: auto !important;
+        padding-top: 2rem;
+        justify-content: space-between !important;
+    }
+
+    #home > .relative.w-full.flex {
+        padding-top: 8.5rem;
+        padding-bottom: 10.5rem !important;
+    }
+
+    #home > .absolute.bottom-\[85px\] {
+        bottom: 56px !important;
+    }
+
+    .hero-badge {
+        font-size: 10px;
+        padding: 5px 11px;
+        border-width: 1.5px;
+        box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.1);
+        animation-duration: 7.5s;
+        touch-action: manipulation;
+    }
+
+    .hero-badge.lg {
+        font-size: 10.5px;
+        padding: 6px 12px;
+    }
+
+    .hero-badge.circle {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    /* Non-overlapping 2-band badge arrangement above & below hero headline */
+    .badge-1 { top: 2.2rem;  left: 4%;   right: auto; --badge-rotate: rotate(-6deg); }
+    .badge-2 { top: 5.0rem;  left: 14%;  right: auto; --badge-rotate: rotate(6deg); }
+    .badge-3 { top: 1.8rem;  left: 36%;  right: auto; --badge-rotate: rotate(-3deg); }
+    .badge-4 { top: 5.2rem;  left: 42%;  right: auto; --badge-rotate: rotate(4deg); }
+    .badge-5 { top: 2.0rem;  right: 16%; left: auto;  --badge-rotate: rotate(-5deg); }
+    .badge-6 { top: 5.1rem;  right: 4%;  left: auto;  --badge-rotate: rotate(5deg); }
+    .badge-7 { top: 1.6rem;  right: 3%;  left: auto;  --badge-rotate: rotate(0deg); }
+
+    /* Prevent horizontal reveal jitter on narrow phone viewports */
+    #journey [data-reveal],
+    #contact [data-reveal] {
+        transform: translate3d(0, 22px, 0);
+    }
+
+    /* Keep 3D folder popup papers cleanly inside mobile viewport */
+    .folder-container {
+        margin-top: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .folder.open .paper:first-child {
+        transform: translate3d(-82%, -72%, 0) rotate(-7deg) !important;
+    }
+
+    .folder.open .paper:nth-child(2) {
+        transform: translate3d(-16%, -72%, 0) rotate(7deg) !important;
+    }
+
+    .folder.open .paper:nth-child(3) {
+        transform: translate3d(-50%, -94%, 0) rotate(0deg) !important;
+    }
+
+    /* Prevent heavy 3D perspective overhead on mobile cards */
+    #journey [style*="perspective"],
+    #projects [style*="perspective"] {
+        perspective: none !important;
+    }
+
+    #journey [style*="translateZ"] {
+        transform: none !important;
+    }
+}
+
+/* ── ACCESSIBILITY: REDUCED MOTION ──────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

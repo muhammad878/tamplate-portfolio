@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth font-sans geist_da832ead-module__aN_Ytq__variable">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="assets/css/tailwind-base.css" />
+    <link rel="stylesheet" href="assets/css/globals.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+
+    <title>Muhammad Jalaluddin Mahfudho | Informatics, Data Science &amp; Web Developer</title>
+    <meta name="description"
+        content="Portofolio Muhammad Jalaluddin Mahfudho — Mahasiswa Teknik Informatika UNISNU Jepara, Data Science Cohort (Coding Camp DBS Foundation), dan Front-End Web Developer." />
+    <meta name="author" content="Muhammad Jalaluddin Mahfudho" />
+    <meta name="keywords"
+        content="Muhammad Jalaluddin Mahfudho,Teknik Informatika UNISNU Jepara,Data Science,Machine Learning,AI Data Labeling,Python,Front-End Developer,Web GIS,Three.js" />
+    <meta property="og:title" content="Muhammad Jalaluddin Mahfudho | Portfolio" />
+    <meta property="og:description"
+        content="Informatics Engineering student focused on Data Science, AI/ML workflows, structured data processing, and interactive web engineering." />
+    <meta property="og:site_name" content="Muhammad Jalaluddin Mahfudho Portfolio" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='26' font-weight='800' fill='%23fff'%3EMJ%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="space_grotesk_1c98dde0-module__UWF_3q__className">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b border-neutral-200 font-mono main-nav">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between relative">
+            <div class="flex-shrink-0 z-20">
+                <a href="#home" aria-label="Muhammad Jalaluddin Home" class="inline-flex items-center gap-2.5 text-black no-underline">
+                    <span class="w-9 h-9 rounded-lg bg-black text-white font-mono text-xs font-bold flex items-center justify-center tracking-tight">MJ</span>
+                </a>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                <a class="text-sm font-bold uppercase tracking-widest text-black hover:text-neutral-500 transition-colors" href="#home">Home</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-black hover:text-neutral-500 transition-colors" href="#about">About</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-black hover:text-neutral-500 transition-colors" href="#projects">Projects</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-black hover:text-neutral-500 transition-colors" href="#journey">Journey</a>
+                <a class="text-sm font-bold uppercase tracking-widest text-black hover:text-neutral-500 transition-colors" href="#contact">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-3 z-20">
+                <a href="https://github.com/muhammad878" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 px-4 py-2 bg-black text-white text-xs font-bold uppercase tracking-wider rounded-full hover:bg-neutral-800 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+                <button aria-label="Buka menu navigasi" id="mobile-menu-btn"
+                    class="p-2 text-black hover:bg-neutral-100 rounded-full transition-colors md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 5h16"></path>
+                        <path d="M4 12h16"></path>
+                        <path d="M4 19h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-20">
+        <div class="relative w-full min-h-screen bg-white font-mono overflow-x-hidden">
+            <!-- ==================== HERO ==================== -->
+            <div id="home" class="relative w-full h-[100dvh] z-10 overflow-hidden flex flex-col items-center justify-end">
+                <div class="absolute bottom-[85px] left-0 w-full z-50">
+                    <div class="w-full border-t-2 border-b-2 border-black bg-white text-black font-mono text-xs md:text-sm uppercase tracking-wider z-20 relative">
+                        <div class="grid grid-cols-2 md:grid-cols-4 divide-x-2 divide-black">
+                            <div class="p-4 flex items-center justify-center md:justify-start gap-3 hover:bg-black hover:text-white transition-colors cursor-default group">
+                                <span class="relative flex h-3 w-3">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                                </span>
+                                <span class="font-bold">Open to Work</span>
+                            </div>
+                            <div class="p-4 flex items-center justify-center md:justify-start hover:bg-black hover:text-white transition-colors cursor-default">
+                                <span>Home Base Jepara, IDN</span>
+                            </div>
+                            <div class="p-4 flex items-center justify-center md:justify-start hover:bg-black hover:text-white transition-colors cursor-default">
+                                <span class="flex gap-2">
+                                    <span class="font-bold">TODAY:</span><span id="today-date">...</span>
+                                </span>
+                            </div>
+                            <div id="scroll-down-btn" role="button" tabindex="0"
+                                class="p-4 flex items-center justify-center gap-2 hover:bg-black hover:text-white transition-colors cursor-pointer animate-pulse">
+                                <span>Scroll Down</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 5v14"></path>
+                                    <path d="m19 12-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative w-full flex flex-col items-center pointer-events-none z-0 pb-[28dvh] md:pb-[40dvh]">
+                    <div class="hero-badges">
+                        <div class="hero-badge badge-1"><span>Data Science</span></div>
+                        <div class="hero-badge dark badge-2">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m18 16 4-4-4-4" />
+                                <path d="m6 8-4 4 4 4" />
+                                <path d="m14.5 4-5 16" />
+                            </svg>
+                        </div>
+                        <div class="hero-badge lg badge-3"><span>AI &amp; ML</span></div>
+                        <div class="hero-badge badge-4"><span>Informatics</span></div>
+                        <div class="hero-badge badge-5"><span>Front-End</span></div>
+                        <div class="hero-badge badge-6"><span>Python &#9733;</span></div>
+                        <div class="hero-badge circle badge-7"><span>&#10038;</span></div>
+                    </div>
+                    <h1 class="w-full text-[12vw] md:text-[14vw] leading-[0.85] md:leading-[0.7] font-black tracking-tighter text-black text-center whitespace-nowrap uppercase">
+                        JALALUDDIN</h1>
+                    <div class="mt-6 md:mt-8 opacity-25 md:opacity-30 text-[10px] md:text-[0.8vw] w-full max-w-[90%] md:max-w-[80%] min-h-[4.5rem]">
+                        <div id="code-typing" class="w-full font-mono leading-relaxed text-justify break-words"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== ABOUT ==================== -->
+            <div class="relative z-20 bg-white -mt-[85px] rounded-t-3xl">
+                <div id="about">
+                    <section class="w-full px-4 pt-12 pb-20 md:pt-20 md:pb-32 bg-white text-black font-mono">
+                        <div class="max-w-6xl mx-auto">
+                            <h2 class="text-4xl md:text-7xl font-black uppercase tracking-tighter mb-8 md:mb-12 text-center md:text-left"
+                                style="opacity:0;transform:translateY(20px)" data-reveal>About Me</h2>
+
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(180px,auto)]">
+                                <!-- Intro Card -->
+                                <div class="relative border-2 border-black rounded-[2rem] p-6 flex flex-col justify-between hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300 overflow-hidden md:col-span-2 bg-white min-h-[280px] md:min-h-[300px]"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="space-y-4">
+                                        <div class="w-12 h-12 bg-black rounded-full flex items-center justify-center text-white text-sm font-black tracking-tight">
+                                            MJ
+                                        </div>
+                                        <h3 class="text-2xl md:text-3xl font-bold leading-tight uppercase">
+                                            Hi, I&#x27;m Muhammad Jalaluddin Mahfudho.
+                                        </h3>
+                                        <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+                                            Informatics Engineering student at UNISNU Jepara and Data Science Cohort at Coding Camp powered by DBS Foundation. Focused on Python-based data analysis, machine learning workflows, structured data validation, and modern Front-End web engineering.<br /><br />
+                                            Experienced in handling sensitive government records, SOP-compliant data processing (Coretax &amp; Microsoft Excel), and delivering public web portals during an internship at the Ministry of Finance of the Republic of Indonesia (KPP Pratama Jepara).
+                                        </p>
+                                        <div class="pt-2 flex flex-wrap gap-3">
+                                            <a href="assets/cv-muhammad-jalaluddin.html" target="_blank"
+                                                class="group relative inline-flex items-center gap-2 px-6 py-3 bg-black text-white text-xs font-black uppercase tracking-[0.2em] rounded-full overflow-hidden transition-all hover:scale-105 active:scale-95">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="relative z-10">
+                                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                                                </svg>
+                                                <span class="relative z-10">View / Print CV</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Profile Card -->
+                                <div class="md:col-span-1 w-full h-[340px] md:h-[360px] flex items-center justify-center self-center cursor-pointer group"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="pc-card-wrapper"
+                                        style="--inner-gradient:linear-gradient(145deg,#2b2b2b 0%,#141414 100%);--behind-glow-color:transparent">
+                                        <div class="pc-card-shell">
+                                            <section class="pc-card">
+                                                <div class="pc-inside">
+                                                    <div class="pc-shine"></div>
+                                                    <div class="pc-content pc-avatar-content relative w-full h-full">
+                                                        <img alt="Muhammad Jalaluddin Mahfudho" decoding="async" class="object-cover"
+                                                            style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent;border-radius:inherit;object-position:top center"
+                                                            src="assets/images/profile-photo.png" />
+
+                                                        <div class="pc-user-info relative z-10">
+                                                            <div class="pc-user-details">
+                                                                <div class="pc-user-text">
+                                                                    <div class="pc-handle">@muhammad878</div>
+                                                                    <div class="pc-status">Open to Work</div>
+                                                                </div>
+                                                            </div>
+                                                            <button type="button" class="pc-contact-btn hover:scale-105 active:scale-95 transition-transform">
+                                                                Hire Me
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </section>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Education Card -->
+                                <div class="relative border-2 border-black rounded-[2rem] p-6 flex flex-col justify-between hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300 overflow-hidden md:col-span-1 bg-neutral-100"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="flex flex-col h-full justify-between gap-4">
+                                        <div class="flex justify-between items-start">
+                                            <div class="p-3 bg-white border border-black rounded-full shadow-sm">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-6 h-6" aria-hidden="true">
+                                                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+                                                    <path d="M22 10v6"></path>
+                                                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                                                </svg>
+                                            </div>
+                                            <span class="text-[10px] font-bold border border-black px-2 py-1 rounded-full bg-black text-white uppercase">
+                                                2023 – 2027
+                                            </span>
+                                        </div>
+                                        <div class="space-y-3">
+                                            <div>
+                                                <h5 class="text-xs font-bold text-gray-500 uppercase flex items-center gap-1 mb-1">
+                                                    Universitas Islam Nahdlatul Ulama Jepara
+                                                </h5>
+                                                <h4 class="font-bold text-lg uppercase leading-tight">S1 Informatics Engineering</h4>
+                                            </div>
+                                            <div class="space-y-1">
+                                                <p class="text-[10px] font-bold text-gray-400 uppercase">Relevant Coursework:</p>
+                                                <div class="flex flex-wrap gap-1">
+                                                    <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[9px] font-semibold text-gray-600">Data Science &amp; ML</span>
+                                                    <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[9px] font-semibold text-gray-600">Artificial Intelligence</span>
+                                                    <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[9px] font-semibold text-gray-600">Web Programming</span>
+                                                    <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[9px] font-semibold text-gray-600">Database Systems</span>
+                                                    <span class="px-2 py-1 bg-white border border-gray-200 rounded text-[9px] font-semibold text-gray-600">Web GIS</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Tech Stack Card -->
+                                <div class="relative border-2 border-black rounded-[2rem] p-6 flex flex-col justify-between hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300 overflow-hidden md:col-span-2"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="flex items-center gap-3 mb-6 border-b-2 border-black/10 pb-4">
+                                        <div class="p-2 bg-black text-white rounded-lg">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true">
+                                                <path d="M12 19h8"></path>
+                                                <path d="m4 17 6-6-6-6"></path>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-xl md:text-2xl font-black uppercase tracking-tight">Tech Stack</h3>
+                                    </div>
+
+                                    <div class="flex flex-col gap-5">
+                                        <div>
+                                            <h4 class="text-[10px] md:text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2.5">
+                                                Core Languages</h4>
+                                            <div class="flex flex-wrap gap-2">
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Python</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">JavaScript (ES6+)</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">HTML5</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">CSS3</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">SQL</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">GDScript</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <h4 class="text-[10px] md:text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2.5">
+                                                Data Science, AI &amp; Libraries</h4>
+                                            <div class="flex flex-wrap gap-2">
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Pandas</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">NumPy</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Streamlit</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Matplotlib / Seaborn</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Three.js</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Leaflet.js</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Godot 4.6</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">IBM Granite</span>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <h4 class="text-[10px] md:text-xs font-bold text-neutral-400 uppercase tracking-widest mb-2.5">
+                                                Tools &amp; Ecosystem</h4>
+                                            <div class="flex flex-wrap gap-2">
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Google Colab</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Jupyter Notebook</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Git &amp; GitHub</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Linux</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Cloudflare Pages/Workers</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Microsoft Excel</span>
+                                                <span class="px-3 py-1.5 bg-neutral-100 border border-neutral-200 hover:border-black rounded-md text-xs font-bold text-neutral-800 transition-colors">Coretax</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Workflow Philosophy Card -->
+                                <div class="relative border-2 border-black rounded-[2rem] p-6 flex flex-col justify-between hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300 overflow-hidden md:col-span-3 bg-[#f8f8f8] border-4 min-h-[260px] md:min-h-0"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="absolute -top-6 -right-2 md:-top-10 md:-right-4 text-[6rem] md:text-[12rem] font-serif text-black/5 pointer-events-none select-none z-0">&quot;</div>
+                                    <div class="flex flex-col md:flex-row gap-6 md:gap-10 items-center md:items-stretch relative z-10 h-full">
+                                        <div class="flex-shrink-0 flex flex-col items-center justify-center w-full md:w-1/3 text-center md:text-left md:items-start border-b-2 md:border-b-0 md:border-r-2 border-black/10 pb-6 md:pb-0 md:pr-10">
+                                            <div class="p-4 bg-black text-white rounded-full mb-4 md:mb-6 shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)]">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true">
+                                                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                                    <rect x="8" y="8" width="8" height="8" rx="1"></rect>
+                                                    <path d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"></path>
+                                                </svg>
+                                            </div>
+                                            <h3 class="text-xl md:text-3xl font-black uppercase leading-tight tracking-tight">
+                                                Workflow Philosophy</h3>
+                                        </div>
+                                        <div class="flex-1 flex flex-col justify-center w-full">
+                                            <p class="text-xs md:text-base lg:text-lg text-neutral-800 leading-relaxed text-center md:text-left">
+                                                My workflow is built on precision and accountability — shaped by internship experience at the Ministry of Finance of the Republic of Indonesia. I approach data pipelines and web engineering with strict guideline adherence: structured, accurate, and audit-ready.
+                                            </p>
+                                            <div class="mt-6 flex flex-wrap justify-center md:justify-start gap-2 md:gap-3">
+                                                <span class="text-[8px] md:text-[10px] font-black px-3 py-1 bg-black text-white rounded-full uppercase tracking-widest">Data Quality &amp; SOP</span>
+                                                <span class="text-[8px] md:text-[10px] font-black px-3 py-1 bg-white border border-black text-black rounded-full uppercase tracking-widest">AI &amp; Analytical Rigor</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- My Focus Card -->
+                                <div class="relative border-2 border-black rounded-[2rem] p-6 flex flex-col justify-between hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-shadow duration-300 overflow-hidden md:col-span-3 bg-black text-white hover:bg-neutral-900"
+                                    style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="grid md:grid-cols-2 gap-8 items-center h-full">
+                                        <div>
+                                            <h3 class="text-2xl md:text-3xl font-black uppercase mb-2">My Focus</h3>
+                                            <p class="text-neutral-400 text-sm leading-relaxed">
+                                                Combining data processing, Python analytics, AI data quality operations, and responsive web interfaces to turn raw data into clear, reliable digital tools.
+                                            </p>
+                                        </div>
+                                        <div class="flex gap-3 justify-start md:justify-end flex-wrap">
+                                            <div class="flex items-center gap-2.5 px-4 py-3 border border-neutral-700 rounded-xl bg-neutral-900/50">
+                                                <span class="font-bold text-sm tracking-wide">Data Analysis</span>
+                                            </div>
+                                            <div class="flex items-center gap-2.5 px-4 py-3 border border-neutral-700 rounded-xl bg-neutral-900/50">
+                                                <span class="font-bold text-sm tracking-wide">AI Data Operations</span>
+                                            </div>
+                                            <div class="flex items-center gap-2.5 px-4 py-3 border border-neutral-700 rounded-xl bg-neutral-900/50">
+                                                <span class="font-bold text-sm tracking-wide">Web Engineering</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- ==================== PROJECTS ==================== -->
+                <div id="projects">
+                    <section class="w-full bg-black text-white py-12 md:py-32 font-mono overflow-hidden relative">
+                        <div class="max-w-6xl mx-auto px-4 md:px-6 relative z-10">
+                            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 md:mb-12 gap-4 md:gap-0">
+                                <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter"
+                                    style="opacity:0;transform:translateY(20px)" data-reveal>
+                                    Selected<br />Works
+                                </h2>
+                                <p class="text-neutral-400 text-sm md:text-base max-w-md text-left md:text-right"
+                                    style="opacity:0;transform:translateX(-20px)" data-reveal>
+                                    A showcase of functional web, GIS, 3D interactive, game, and data analytics projects built with precision.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-col gap-16 md:gap-24">
+                                <!-- Project 1: Shift Closing Calculator -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Interactive 3D Web App</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://github.com/muhammad878/shift-closing-calculator" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">Shift Closing Calculator</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">Real-time shift closing report calculator paired with a Three.js interactive 3D desk calculator landing page, automated target KPIs, focus product ratios, and local closing history.</p>
+                                        <div class="grid grid-cols-3 gap-4 border-l-2 border-neutral-800 pl-4">
+                                            <div><p class="text-lg font-black text-white">Three.js</p><p class="text-[10px] text-neutral-500 uppercase">3D Asset</p></div>
+                                            <div><p class="text-lg font-black text-white">Real-Time</p><p class="text-[10px] text-neutral-500 uppercase">KPI Calc</p></div>
+                                            <div><p class="text-lg font-black text-white">Local</p><p class="text-[10px] text-neutral-500 uppercase">History</p></div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">JavaScript</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Three.js</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">HTML5 / CSS3</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://github.com/muhammad878/shift-closing-calculator" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                View Repository &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://github.com/muhammad878/shift-closing-calculator" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="Shift Closing Calculator 3D Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/closing-calc.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Project 2: GIS UMKM Rengging -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Geographic Info System</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://gis-umkm-rengging.pages.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">GIS UMKM Rengging</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">A Geographic Information System (GIS) developed to map and promote MSMEs (UMKM) in Rengging Village, enabling residents and visitors to locate local businesses on interactive maps.</p>
+                                        <div class="grid grid-cols-3 gap-4 border-l-2 border-neutral-800 pl-4">
+                                            <div><p class="text-lg font-black text-white">Leaflet</p><p class="text-[10px] text-neutral-500 uppercase">Maps</p></div>
+                                            <div><p class="text-lg font-black text-white">GeoJSON</p><p class="text-[10px] text-neutral-500 uppercase">Spatial Data</p></div>
+                                            <div><p class="text-lg font-black text-white">Local</p><p class="text-[10px] text-neutral-500 uppercase">MSME</p></div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Web GIS</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">JavaScript</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Cloudflare Pages</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://gis-umkm-rengging.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                Visit Site &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://gis-umkm-rengging.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="GIS UMKM Rengging Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/gis-umkm.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Project 3: E-Commerce Public Data Dashboard (Olist) -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Data Science &amp; Analytics</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                Olist E-Commerce Dashboard
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">Interactive Streamlit analytics dashboard analyzing 100,000+ historical Brazilian e-commerce transactions (Olist Dataset) to track top revenue categories and delivery-delay effects on customer review scores.</p>
+                                        <div class="grid grid-cols-3 gap-4 border-l-2 border-neutral-800 pl-4">
+                                            <div><p class="text-lg font-black text-white">100K+</p><p class="text-[10px] text-neutral-500 uppercase">Orders</p></div>
+                                            <div><p class="text-lg font-black text-white">Pandas</p><p class="text-[10px] text-neutral-500 uppercase">EDA Pipeline</p></div>
+                                            <div><p class="text-lg font-black text-white">Streamlit</p><p class="text-[10px] text-neutral-500 uppercase">Dashboard</p></div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Python</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Pandas</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Matplotlib / Seaborn</span>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <div class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="Olist E-Commerce Dashboard Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/olist-dashboard.svg" />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Project 4: Panduan NPWP Magang -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Public Web Guide</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://panduan-npwp-magang.muhdidin12.workers.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">Panduan NPWP</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">A public digital documentation portal developed during internship at KPP Pratama Jepara to guide applicants step-by-step through Tax Identification Number (NPWP) registration.</p>
+                                        <div class="grid grid-cols-3 gap-4 border-l-2 border-neutral-800 pl-4">
+                                            <div><p class="text-lg font-black text-white">KPP</p><p class="text-[10px] text-neutral-500 uppercase">Pratama Jepara</p></div>
+                                            <div><p class="text-lg font-black text-white">Workers</p><p class="text-[10px] text-neutral-500 uppercase">Edge Deploy</p></div>
+                                            <div><p class="text-lg font-black text-white">Clear</p><p class="text-[10px] text-neutral-500 uppercase">UX Flow</p></div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">HTML5 / CSS3</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Documentation</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Cloudflare Workers</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://panduan-npwp-magang.muhdidin12.workers.dev/" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                Visit Site &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://panduan-npwp-magang.muhdidin12.workers.dev/" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="Panduan NPWP Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/panduan-npwp.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Project 5: Adventure of Arka (Godot 4.6) -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">2D Action-Platformer</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://github.com/muhammad878/game_godot" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">Adventure of Arka</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">Multi-level 2D action-platformer built in Godot Engine 4.6 featuring sword combat, enemy AI behaviors, healing item inventory, parallax worlds, story progression, and Android touch controls.</p>
+                                        <div class="grid grid-cols-3 gap-4 border-l-2 border-neutral-800 pl-4">
+                                            <div><p class="text-lg font-black text-white">Godot 4.6</p><p class="text-[10px] text-neutral-500 uppercase">Engine</p></div>
+                                            <div><p class="text-lg font-black text-white">GDScript</p><p class="text-[10px] text-neutral-500 uppercase">Gameplay</p></div>
+                                            <div><p class="text-lg font-black text-white">Android</p><p class="text-[10px] text-neutral-500 uppercase">Touch UI</p></div>
+                                        </div>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Godot Engine</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">GDScript</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Mobile Export</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://github.com/muhammad878/game_godot" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                View Repository &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://github.com/muhammad878/game_godot" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="Adventure of Arka Godot Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/adventure-arka.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Project 6: 17 Agustus 80 -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Landing Page</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://17agustus80.pages.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">17 Agustus 80</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">Event portal and informational landing page built for Indonesia&#x27;s 80th Independence Day celebration, featuring competition schedules and community announcements.</p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">HTML / CSS</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">JavaScript</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Cloudflare Pages</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://17agustus80.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                Visit Site &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://17agustus80.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="17 Agustus 80 Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/17agustus80.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Project 7: Barbercho -->
+                                <div class="group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 border-t border-neutral-800 pt-8 md:pt-12 items-center" style="opacity:0;transform:translateY(50px)" data-reveal>
+                                    <div class="md:col-span-5 flex flex-col gap-6 order-2 md:order-1">
+                                        <div>
+                                            <div class="flex items-center gap-3 mb-3">
+                                                <span class="text-[10px] font-bold px-3 py-1 border border-neutral-700 rounded-full text-neutral-400 uppercase tracking-widest bg-neutral-900/50">Business Website</span>
+                                            </div>
+                                            <h3 class="text-3xl md:text-4xl font-bold uppercase leading-tight text-white group-hover:text-neutral-300 transition-colors">
+                                                <a href="https://barbercho.pages.dev/" target="_blank" rel="noopener noreferrer" class="hover:text-neutral-400">Barbercho</a>
+                                            </h3>
+                                        </div>
+                                        <p class="text-neutral-400 text-sm leading-relaxed">Responsive dark-theme website built for a local barbershop studio, showcasing services, pricing tiers, and interactive gallery sections.</p>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">HTML / CSS</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">JavaScript</span>
+                                            <span class="text-[10px] font-bold px-3 py-1.5 bg-neutral-900 border border-neutral-800 rounded text-neutral-300">Responsive UI</span>
+                                        </div>
+                                        <div class="flex flex-wrap gap-6 pt-2 items-center">
+                                            <a href="https://barbercho.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative overflow-hidden group/btn flex items-center gap-2 text-sm font-bold pb-1 text-white">
+                                                <span class="absolute bottom-0 left-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover/btn:w-full"></span>
+                                                Visit Site &rarr;
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-7 order-1 md:order-2" style="perspective:1000px">
+                                        <a href="https://barbercho.pages.dev/" target="_blank" rel="noopener noreferrer" class="relative block w-full aspect-video bg-neutral-900 rounded-2xl border border-neutral-800 group-hover:border-neutral-500 cursor-pointer shadow-2xl overflow-hidden" data-tilt>
+                                            <img alt="Barbercho Preview" width="800" height="450" decoding="async" class="object-cover w-full h-full" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" src="assets/images/projects/barbercho.svg" />
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- ==================== JOURNEY ==================== -->
+                <section id="journey" class="scroll-mt-20 relative w-full bg-white text-black py-16 md:py-32 font-mono overflow-hidden">
+                    <div class="absolute inset-0 z-0 opacity-[0.02] pointer-events-none"
+                        style="background-image:linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px);background-size:32px 32px">
+                    </div>
+                    <div class="max-w-6xl mx-auto px-4 relative z-10">
+                        <div class="mb-16 md:mb-24 text-center px-4">
+                            <div style="opacity:0;transform:translateY(30px)" data-reveal>
+                                <h2 class="text-4xl md:text-8xl font-black uppercase tracking-tighter mb-4 relative inline-block">
+                                    My Journey
+                                </h2>
+                                <p class="text-neutral-500 text-sm md:text-lg max-w-xl mx-auto font-medium">
+                                    Milestones of growth: From university labs and government data operations to AI &amp; Data Science engineering.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <div class="absolute left-[27px] md:left-1/2 top-0 bottom-0 w-[2px] bg-neutral-100 transform md:-translate-x-1/2 rounded-full"></div>
+                            <div id="journey-progress-line"
+                                class="absolute left-[27px] md:left-1/2 top-0 bottom-0 w-[2px] bg-black transform md:-translate-x-1/2 z-10 origin-top"
+                                style="transform:scaleY(0);transform-origin:50% 0% 0">
+                            </div>
+
+                            <div class="space-y-16 md:space-y-20">
+                                <!-- 2026: DBS Coding Camp -->
+                                <div class="relative flex flex-col md:flex-row items-center md:items-stretch gap-8 md:gap-0 md:flex-row-reverse">
+                                    <div class="flex-1 w-full md:w-1/2 z-20 md:pl-12 lg:pl-16">
+                                        <div class="relative p-6 md:p-8 border-2 border-black bg-white rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]"
+                                            style="opacity:0;transform:translateX(30px)" data-reveal>
+                                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                <span class="md:hidden text-[10px] font-black px-3 py-1 bg-black text-white rounded-full tracking-widest">2026</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 bg-neutral-900 text-white rounded-full uppercase tracking-widest">Data Science Cohort</span>
+                                            </div>
+                                            <h3 class="text-xl md:text-2xl font-black uppercase leading-tight mt-1 text-black">Data Science &amp; ML Participant</h3>
+                                            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-wide mt-1 mb-4">Coding Camp powered by DBS Foundation · Remote</p>
+                                            <p class="text-xs text-neutral-600 leading-relaxed mb-6 font-medium">
+                                                Mastering end-to-end Python data workflows — cleaning, exploratory data analysis (EDA), visualization, and supervised machine learning using Pandas, NumPy, Google Colab, and Jupyter Notebook.
+                                            </p>
+                                            <div class="flex flex-wrap gap-2 pt-4 border-t border-black/10">
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Python</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Pandas &amp; NumPy</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Machine Learning</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Streamlit</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute left-[27px] md:left-1/2 top-8 md:top-1/2 w-4 h-4 bg-black rounded-full transform -translate-x-1/2 md:-translate-y-1/2 z-30"></div>
+                                    <div class="flex-1 w-full md:w-1/2 flex flex-col items-center justify-center pl-14 md:pl-0 z-10 md:items-start md:pr-12 lg:pr-16">
+                                        <span class="text-6xl md:text-[90px] font-black text-neutral-200 select-none leading-none mb-4">2026</span>
+                                        <div class="cursor-pointer folder-container">
+                                            <div class="folder" style="--folder-color:#a3a3a3;--folder-back-color:#737373;--paper-3:#ffffff">
+                                                <div class="folder__back">
+                                                    <div class="paper paper-1"><div class="paper-content"><img alt="DBS Coding Camp Archive" src="assets/images/journey/dbs-2026.svg" /></div></div>
+                                                    <div class="paper paper-2"><div class="paper-content"><img alt="Olist Dashboard Preview" src="assets/images/projects/olist-dashboard.svg" /></div></div>
+                                                    <div class="paper paper-3"><div class="paper-content"><img alt="DBS Coding Camp Summary" src="assets/images/journey/dbs-2026.svg" /></div></div>
+                                                    <div class="folder__front"></div>
+                                                    <div class="folder__front right"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="mt-4 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-400">Tap Folder</span>
+                                    </div>
+                                </div>
+
+                                <!-- 2025: Ministry of Finance / KPP Pratama Jepara -->
+                                <div class="relative flex flex-col md:flex-row items-center md:items-stretch gap-8 md:gap-0">
+                                    <div class="flex-1 w-full md:w-1/2 z-20 md:pr-12 lg:pr-16">
+                                        <div class="relative p-6 md:p-8 border-2 border-black bg-white rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]"
+                                            style="opacity:0;transform:translateX(-30px)" data-reveal>
+                                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                <span class="md:hidden text-[10px] font-black px-3 py-1 bg-black text-white rounded-full tracking-widest">2025</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 bg-neutral-900 text-white rounded-full uppercase tracking-widest">Government Internship</span>
+                                            </div>
+                                            <h3 class="text-xl md:text-2xl font-black uppercase leading-tight mt-1 text-black">Data Processing &amp; Information Intern</h3>
+                                            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-wide mt-1 mb-4">Kementerian Keuangan RI — KPP Pratama Jepara (PKD Batch 3)</p>
+                                            <p class="text-xs text-neutral-600 leading-relaxed mb-6 font-medium">
+                                                Verified and digitized official notary data into the national Coretax platform under strict SOP and privacy standards, reconciled internal reports in Microsoft Excel, and contributed to the NPWP public guide website.
+                                            </p>
+                                            <div class="flex flex-wrap gap-2 pt-4 border-t border-black/10">
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Coretax</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Data QA &amp; SOP</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Microsoft Excel</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Web Guide</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute left-[27px] md:left-1/2 top-8 md:top-1/2 w-4 h-4 bg-black rounded-full transform -translate-x-1/2 md:-translate-y-1/2 z-30"></div>
+                                    <div class="flex-1 w-full md:w-1/2 flex flex-col items-center justify-center pl-14 md:pl-0 z-10 md:items-end md:pl-12 lg:pl-16">
+                                        <span class="text-6xl md:text-[90px] font-black text-neutral-200 select-none leading-none mb-4">2025</span>
+                                        <div class="cursor-pointer folder-container">
+                                            <div class="folder" style="--folder-color:#a3a3a3;--folder-back-color:#737373;--paper-3:#ffffff">
+                                                <div class="folder__back">
+                                                    <div class="paper paper-1"><div class="paper-content"><img alt="KPP Pratama Archive" src="assets/images/journey/kpp-2025.svg" /></div></div>
+                                                    <div class="paper paper-2"><div class="paper-content"><img alt="Panduan NPWP Preview" src="assets/images/projects/panduan-npwp.svg" /></div></div>
+                                                    <div class="paper paper-3"><div class="paper-content"><img alt="KPP Pratama Summary" src="assets/images/journey/kpp-2025.svg" /></div></div>
+                                                    <div class="folder__front"></div>
+                                                    <div class="folder__front right"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="mt-4 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-400">Tap Folder</span>
+                                    </div>
+                                </div>
+
+                                <!-- 2024: English & Certifications -->
+                                <div class="relative flex flex-col md:flex-row items-center md:items-stretch gap-8 md:gap-0 md:flex-row-reverse">
+                                    <div class="flex-1 w-full md:w-1/2 z-20 md:pl-12 lg:pl-16">
+                                        <div class="relative p-6 md:p-8 border-2 border-black bg-white rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]"
+                                            style="opacity:0;transform:translateX(30px)" data-reveal>
+                                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                <span class="md:hidden text-[10px] font-black px-3 py-1 bg-black text-white rounded-full tracking-widest">2024</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 bg-neutral-900 text-white rounded-full uppercase tracking-widest">Training &amp; Web Dev</span>
+                                            </div>
+                                            <h3 class="text-xl md:text-2xl font-black uppercase leading-tight mt-1 text-black">English Intensive &amp; Tech Certifications</h3>
+                                            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-wide mt-1 mb-4">Kampung Inggris Jogja · IBM Granite · Dicoding</p>
+                                            <p class="text-xs text-neutral-600 leading-relaxed mb-6 font-medium">
+                                                Completed intensive English training alongside software development and AI code optimization certifications (IBM Granite &amp; Dicoding) while building independent web and GIS projects.
+                                            </p>
+                                            <div class="flex flex-wrap gap-2 pt-4 border-t border-black/10">
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">IBM Granite</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Dicoding</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">English</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute left-[27px] md:left-1/2 top-8 md:top-1/2 w-4 h-4 bg-black rounded-full transform -translate-x-1/2 md:-translate-y-1/2 z-30"></div>
+                                    <div class="flex-1 w-full md:w-1/2 flex flex-col items-center justify-center pl-14 md:pl-0 z-10 md:items-start md:pr-12 lg:pr-16">
+                                        <span class="text-6xl md:text-[90px] font-black text-neutral-200 select-none leading-none mb-4">2024</span>
+                                        <div class="cursor-pointer folder-container">
+                                            <div class="folder" style="--folder-color:#a3a3a3;--folder-back-color:#737373;--paper-3:#ffffff">
+                                                <div class="folder__back">
+                                                    <div class="paper paper-1"><div class="paper-content"><img alt="Kampung Inggris Archive" src="assets/images/journey/english-2024.svg" /></div></div>
+                                                    <div class="paper paper-2"><div class="paper-content"><img alt="GIS UMKM Preview" src="assets/images/projects/gis-umkm.svg" /></div></div>
+                                                    <div class="paper paper-3"><div class="paper-content"><img alt="Training Summary" src="assets/images/journey/english-2024.svg" /></div></div>
+                                                    <div class="folder__front"></div>
+                                                    <div class="folder__front right"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="mt-4 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-400">Tap Folder</span>
+                                    </div>
+                                </div>
+
+                                <!-- 2023: UNISNU Jepara -->
+                                <div class="relative flex flex-col md:flex-row items-center md:items-stretch gap-8 md:gap-0">
+                                    <div class="flex-1 w-full md:w-1/2 z-20 md:pr-12 lg:pr-16">
+                                        <div class="relative p-6 md:p-8 border-2 border-black bg-white rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]"
+                                            style="opacity:0;transform:translateX(-30px)" data-reveal>
+                                            <div class="flex flex-wrap items-center gap-2 mb-3">
+                                                <span class="md:hidden text-[10px] font-black px-3 py-1 bg-black text-white rounded-full tracking-widest">2023</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 bg-neutral-900 text-white rounded-full uppercase tracking-widest">Academic</span>
+                                            </div>
+                                            <h3 class="text-xl md:text-2xl font-black uppercase leading-tight mt-1 text-black">S1 Informatics Engineering</h3>
+                                            <p class="text-[10px] font-bold text-neutral-500 uppercase tracking-wide mt-1 mb-4">Universitas Islam Nahdlatul Ulama (UNISNU) Jepara</p>
+                                            <p class="text-xs text-neutral-600 leading-relaxed mb-6 font-medium">
+                                                Building a strong foundation in algorithms, database systems, software engineering, artificial intelligence, web GIS, and game development.
+                                            </p>
+                                            <div class="flex flex-wrap gap-2 pt-4 border-t border-black/10">
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Algorithms</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">Database</span>
+                                                <span class="text-[9px] font-bold px-2.5 py-1 border border-neutral-200 bg-neutral-50 rounded text-neutral-600 uppercase">AI &amp; Web</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute left-[27px] md:left-1/2 top-8 md:top-1/2 w-4 h-4 bg-black rounded-full transform -translate-x-1/2 md:-translate-y-1/2 z-30"></div>
+                                    <div class="flex-1 w-full md:w-1/2 flex flex-col items-center justify-center pl-14 md:pl-0 z-10 md:items-end md:pl-12 lg:pl-16">
+                                        <span class="text-6xl md:text-[90px] font-black text-neutral-200 select-none leading-none mb-4">2023</span>
+                                        <div class="cursor-pointer folder-container">
+                                            <div class="folder" style="--folder-color:#a3a3a3;--folder-back-color:#737373;--paper-3:#ffffff">
+                                                <div class="folder__back">
+                                                    <div class="paper paper-1"><div class="paper-content"><img alt="UNISNU Jepara Archive" src="assets/images/journey/unisnu-2023.svg" /></div></div>
+                                                    <div class="paper paper-2"><div class="paper-content"><img alt="Godot Game Preview" src="assets/images/projects/adventure-arka.svg" /></div></div>
+                                                    <div class="paper paper-3"><div class="paper-content"><img alt="UNISNU Summary" src="assets/images/journey/unisnu-2023.svg" /></div></div>
+                                                    <div class="folder__front"></div>
+                                                    <div class="folder__front right"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="mt-4 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-400">Tap Folder</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== CONTACT ==================== -->
+                <div id="contact">
+                    <section class="w-full bg-black text-white py-24 md:py-32 font-mono relative overflow-hidden">
+                        <div class="max-w-6xl mx-auto px-4 relative z-10">
+                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 mb-24">
+                                <div>
+                                    <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-6"
+                                        style="opacity:0;transform:translateY(20px)" data-reveal>
+                                        Let&#x27;s Start<br />A Project
+                                    </h2>
+                                    <p class="text-neutral-400 text-lg mb-12 max-w-md" style="opacity:0" data-reveal>
+                                        Available for AI Data Labeling, Data Analysis, Front-End Web projects, and remote collaboration.
+                                    </p>
+
+                                    <div class="mb-10">
+                                        <p class="text-xs font-bold text-neutral-500 uppercase mb-4 tracking-wider">Direct Email</p>
+                                        <button type="button" aria-label="Copy email address" id="copy-email"
+                                            class="flex items-center gap-4 px-6 py-4 border border-neutral-800 rounded-xl bg-neutral-900/50 hover:bg-neutral-800 hover:border-neutral-700 transition-all group w-full md:w-auto">
+                                            <div class="p-3 bg-black rounded-full border border-neutral-800 group-hover:border-white transition-colors">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-5 h-5 text-white" aria-hidden="true">
+                                                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                                </svg>
+                                            </div>
+                                            <span class="text-lg font-bold tracking-tight flex-1 text-left">muhdidin12@gmail.com</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                class="w-5 h-5 text-neutral-500 group-hover:text-white" aria-hidden="true">
+                                                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                                                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                                            </svg>
+                                        </button>
+                                    </div>
+
+                                    <div>
+                                        <p class="text-xs font-bold text-neutral-500 uppercase mb-4 tracking-wider">Social &amp; Direct Links</p>
+                                        <div class="flex gap-4">
+                                            <a href="https://www.linkedin.com/in/muhammad-jalaludin-mahfudho-473629286" target="_blank"
+                                                rel="noopener noreferrer" aria-label="LinkedIn Profile"
+                                                class="w-14 h-14 flex items-center justify-center border border-neutral-800 rounded-xl bg-black hover:bg-white hover:text-black hover:border-white transition-all duration-300">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-5 h-5" aria-hidden="true">
+                                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                                    <rect width="4" height="12" x="2" y="9"></rect>
+                                                    <circle cx="4" cy="4" r="2"></circle>
+                                                </svg>
+                                            </a>
+                                            <a href="https://github.com/muhammad878" target="_blank"
+                                                rel="noopener noreferrer" aria-label="GitHub Profile"
+                                                class="w-14 h-14 flex items-center justify-center border border-neutral-800 rounded-xl bg-black hover:bg-white hover:text-black hover:border-white transition-all duration-300">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-5 h-5" aria-hidden="true">
+                                                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                                                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                                                </svg>
+                                            </a>
+                                            <a href="https://wa.me/6285950109136" target="_blank"
+                                                rel="noopener noreferrer" aria-label="WhatsApp Direct"
+                                                class="w-14 h-14 flex items-center justify-center border border-neutral-800 rounded-xl bg-black hover:bg-white hover:text-black hover:border-white transition-all duration-300">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                                    class="w-5 h-5" aria-hidden="true">
+                                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="relative" style="opacity:0;transform:translateX(50px)" data-reveal>
+                                    <div class="bg-neutral-900/30 border border-neutral-800 p-8 rounded-3xl backdrop-blur-sm">
+                                        <form id="contact-form" class="flex flex-col gap-6">
+                                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                                <div class="space-y-2">
+                                                    <label class="text-xs font-bold uppercase text-neutral-500">Your Name</label>
+                                                    <input required type="text" placeholder="Your Name"
+                                                        class="w-full bg-black border border-neutral-800 rounded-lg p-4 focus:border-white focus:outline-none transition-colors placeholder:text-neutral-700"
+                                                        name="name" />
+                                                </div>
+                                                <div class="space-y-2">
+                                                    <label class="text-xs font-bold uppercase text-neutral-500">Your Email</label>
+                                                    <input required type="email" placeholder="you@example.com"
+                                                        class="w-full bg-black border border-neutral-800 rounded-lg p-4 focus:border-white focus:outline-none transition-colors placeholder:text-neutral-700"
+                                                        name="email" />
+                                                </div>
+                                            </div>
+                                            <div class="space-y-2">
+                                                <label class="text-xs font-bold uppercase text-neutral-500">Subject</label>
+                                                <select name="subject" aria-label="Pilih subjek pesan"
+                                                    class="w-full bg-black border border-neutral-800 rounded-lg p-4 focus:border-white focus:outline-none transition-colors text-neutral-300 appearance-none cursor-pointer">
+                                                    <option value="AI Data &amp; Analytics Opportunity">AI Data &amp; Analytics Opportunity</option>
+                                                    <option value="Project Collaboration">Project Collaboration</option>
+                                                    <option value="Job Opportunity">Job Opportunity</option>
+                                                    <option value="General Inquiry">General Inquiry</option>
+                                                </select>
+                                            </div>
+                                            <div class="space-y-2">
+                                                <label class="text-xs font-bold uppercase text-neutral-500">Message</label>
+                                                <textarea name="message" required rows="5"
+                                                    placeholder="Tell me about your project or role..."
+                                                    class="w-full bg-black border border-neutral-800 rounded-lg p-4 focus:border-white focus:outline-none transition-colors placeholder:text-neutral-700 resize-none"></textarea>
+                                            </div>
+                                            <button type="submit"
+                                                class="mt-4 bg-white text-black font-bold py-4 px-8 rounded-xl flex items-center justify-center gap-2 hover:bg-neutral-200 transition-all">
+                                                SEND MESSAGE
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="w-full border-t border-neutral-900 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-neutral-500 gap-4">
+                                <p>&copy; 2026 Muhammad Jalaluddin Mahfudho. All Rights Reserved.</p>
+                                <div class="flex gap-6">
+                                    <span>Home Base Jepara, IDN</span>
+                                    <span>Available for Remote &amp; AI Data Roles</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
